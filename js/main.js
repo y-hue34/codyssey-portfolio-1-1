@@ -35,10 +35,13 @@ menuButton.addEventListener('click', () => {
   state.menuOpen = !state.menuOpen;
   renderMenu();
 });
-$$('.nav-links a').forEach((link) => link.addEventListener('click', () => {
+// HTML의 onclick 대신 부모 메뉴에 리스너를 연결해 링크 클릭을 위임한다.
+// 링크가 추가되어도 리스너를 다시 등록할 필요가 없다.
+menu.addEventListener('click', (event) => {
+  if (!event.target.closest('a')) return;
   state.menuOpen = false;
   renderMenu();
-}));
+});
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && state.menuOpen) {
     state.menuOpen = false;
