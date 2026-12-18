@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="y-hue34의 웹 개발 포트폴리오">
+  <title>y-hue34 | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+  <header class="site-header" id="header">
+    <nav class="nav wrap" aria-label="주요 메뉴">
+      <a class="brand" href="#hero" aria-label="홈">Y<span>.</span></a>
+      <div class="nav-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="다크 모드 전환" aria-pressed="false">◐</button>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      </div>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">소개</a><a href="#skills">기술</a><a href="#projects">프로젝트</a><a href="#contact">연락</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="wrap hero-content">
+        <p class="eyebrow"><span class="dot"></span> WEB PORTFOLIO</p>
+        <h1>안녕하세요.<br><span>y-hue34</span>입니다.</h1>
+        <p class="lead">웹의 기본을 익히고, 작은 아이디어를 실제 화면으로 만듭니다.</p>
+        <div class="hero-buttons"><a class="button primary" href="#projects">프로젝트 보기 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#contact">연락하기</a></div>
+      </div>
+    </section>
+    <section class="section wrap reveal" id="about">
+      <p class="eyebrow">01 / ABOUT</p><h2>자기소개</h2>
+      <div class="about-grid">
+        <img class="profile" src="images/profile.svg" alt="Y 글자와 원을 조합한 파란색 프로필 일러스트" width="320" height="320">
+        <div><h3>배우고 만들며 성장합니다.</h3><p>안녕하세요, y-hue34입니다. HTML, CSS, JavaScript를 공부하며 사용하기 편한 웹페이지를 만드는 연습을 하고 있습니다.</p><p>화면의 구조와 반응형 레이아웃, 사용자 이벤트가 화면 변화로 이어지는 과정에 관심이 있습니다.</p></div>
+      </div>
+    </section>
+    <section class="section tinted reveal" id="skills"><div class="wrap">
+      <p class="eyebrow">02 / SKILLS</p><h2>기술 스택</h2>
+      <ul class="skills-list"><li><strong>HTML</strong><span>시맨틱 문서 구조</span></li><li><strong>CSS</strong><span>반응형 레이아웃</span></li><li><strong>JavaScript</strong><span>DOM과 비동기 처리</span></li><li><strong>Git / GitHub</strong><span>버전 관리와 배포</span></li></ul>
+    </div></section>
+    <section class="section wrap reveal" id="projects">
+      <p class="eyebrow">03 / PROJECTS</p><h2>프로젝트</h2><p class="section-intro">GitHub에 공개한 저장소를 모았습니다.</p>
+      <div id="project-status" class="status" role="status" aria-live="polite">프로젝트 로딩 중...</div>
+      <button id="retry" class="button secondary" type="button" hidden>다시 시도</button>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+    <section class="section tinted reveal" id="contact"><div class="wrap">
+      <p class="eyebrow">04 / CONTACT</p><h2>문의하기</h2><p class="section-intro">문의 내용을 입력해 주세요. 이 폼은 입력 검증을 위한 예시입니다.</p>
+      <form id="contact-form" novalidate>
+        <div class="field"><label for="name">이름</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><span class="error" id="name-error"></span></div>
+        <div class="field"><label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="error" id="email-error"></span></div>
+        <div class="field"><label for="message">메시지</label><textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea><span class="error" id="message-error"></span></div>
+        <button class="button primary" type="submit">문의 확인</button><p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>© 2026 y-hue34</span><a href="https://github.com/y-hue34" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+  <button class="to-top" id="to-top" type="button" aria-label="맨 위로 이동" hidden>↑</button>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Y 프로필 일러스트</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182b69"/><stop offset="1" stop-color="#4775e7"/></linearGradient></defs>
+  <rect width="320" height="320" rx="32" fill="url(#bg)"/>
+  <g fill="none" stroke="#a9c5ff" opacity=".35">
+    <circle cx="160" cy="160" r="119"/><circle cx="160" cy="160" r="101"/><circle cx="160" cy="160" r="83"/>
+  </g>
+  <path d="M91 91h36l34 56 34-56h36l-54 85v53h-32v-53z" fill="#fff"/>
+  <circle cx="222" cy="219" r="11" fill="#b4cbff"/>
+</svg>
